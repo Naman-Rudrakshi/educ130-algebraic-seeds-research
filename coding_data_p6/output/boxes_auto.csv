@@ -1,0 +1,278 @@
+tracking,box_id,box_order,order_source,cells,checked_sums,flag_invalid,flag_copy,filled_at_mid,notes,coder
+P6-01,1,,default,"_,_,_/_,_,_/_,_,_",0,0,0,1,"Whole box crossed out with vertical scribbles down each column. Only crossed-out content, so all cells coded blank. The digits under the scribbles read about 7(over 4?),9,8/3,5,7/2,1,6.",auto
+P6-01,2,1,default,"4,9,3/_,5,_/7,1,6",0,0,0,1,"A long pen stroke runs from c4 through c5 to c8, and a curve crosses c6. It may be a partial cross-out, but the digits are still readable, so they are transcribed. c2 is a 9 that looks written over another digit (4?). c5 5 is traced over. '5 2 1 5' is written below the box, above the 'Did this one last' text; it is unclear whether these are sums or which box they belong to.",auto
+P6-01,3,2,default,"4,_,1/2,5,8/9,_,6",0,0,0,1,"An '8' is written outside the box to the right of the top row; it is not a sum of that row. '11/4' is written below, between boxes 3 and 6.",auto
+P6-01,4,3,default,"1,8,_/9,1,6/2,7,_",0,1,0,1,c6 is oddly shaped (like a 'z' or 'ɛ'); read as 6. The digit 1 is repeated in c1 and c5.,auto
+P6-01,5,11,evidence,"2,9,4/7,5,3/6,1,8",0,0,0,1,"Box is circled, with 'Did this one last' written above it, so it is the last of the 11 filled boxes (box 1 is all crossed out). c1 2 is written over a 2. c3 4 is written over 1/7. c7 6 is written over 8. In mid photo 2, c4 and c6 were blank, so 7 and 3 were added later. '5 2 1 5' above and '16' (6 over 8?) below may be sums, but they do not match this box's lines, so checked_sums is coded 0.",auto
+P6-01,6,5,default,"_,2,_/4,9,1/_,3,_",1,0,0,1,"'14' is written to the right of row 2, and 4+9+1=14. '11/4' above the box may be the column sum 14 (2+9+3). In mid photo 1, only c5 9 was present.",auto
+P6-01,7,6,default,"3,_,_/9,6,1/4,_,7",0,0,0,1,,auto
+P6-01,8,7,default,"_,8,_/9,3,4/_,_,_",0,0,0,1,"c2 is overwritten; the 8 is on top, probably over a 6.",auto
+P6-01,9,8,default,"_,1,_/_,_,_/_,2,_",0,0,0,1,,auto
+P6-01,10,9,default,"_,9,_/2,_,8/_,1,?",0,0,0,1,"c9 is an unclear mark like an 'r' or '(' with a hook. It could be an incomplete 7 or 6, or a 1, and the 1–9-once rule does not settle it.; low confidence: c9=?(0.40)",auto
+P6-01,11,10,default,"2,9,_/_,_,_/_,1,8",0,0,0,1,c2 is written like a 'd'; read as 9.,auto
+P6-01,12,11,default,"_,9,8/_,_,_/_,1,_",0,0,0,1,,auto
+P6-11,1,1,default,"1,3,8/5,9,6/7,2,4",1,0,0,1,"c4: 5 written over another digit (possibly 9). c9: 4 written over (traced or corrected). Sums 20 and 14 to the right of rows 2 and 3, and 14 14 14 under the columns.",auto
+P6-11,2,2,default,"4,_,2/_,1,_/5,_,3",1,0,0,1,Diagonal sums of 8 written at the top-right and bottom-right corners.,auto
+P6-11,3,3,default,"4,_,1/6,9,_/8,_,5",1,0,0,1,18 at the top-right and bottom-right corners and 18 under the left column. A scribbled-out mark to the right of row 2.,auto
+P6-11,4,4,default,"1,2,3/_,8,_/_,_,_",0,0,0,1,,auto
+P6-11,5,5,default,"1,2,3/6,5,4/7,8,9",1,0,0,1,14 written under the left column.,auto
+P6-11,6,6,default,"1,2,3/6,5,4/9,8,7",1,0,0,1,"Under the grid: 17 crossed out, then 15.",auto
+P6-11,7,7,default,"1,2,3/4,5,6/9,8,7",1,0,0,1,"c7: 9 written over another digit (possibly 4). Faint pencil scribble lines run across the grid. 15 left of row 2, and 17 14 15 16 underneath (diagonal and column sums).",auto
+P6-11,8,8,default,"1,7,5/4,9,2/6,3,8",1,0,0,1,"c2 7, c3 5 and c9 8 each appear written over earlier digits. 18 at the bottom-right, and an overwritten 1? under the middle column. In mid-period photo 2 this grid held faint, different digits.",auto
+P6-11,9,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-11,10,9,default,"4,3,8/9,5,1/2,7,6",1,0,0,0,"c1: 4 heavily overwritten (traced or corrected). Grid is circled. 15 is written beside every row, under every column and at the diagonal. It is a correct magic square. Empty in all mid-period photos.",auto
+P6-11,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,The edge of the circle around box 10 crosses the left of the grid.,auto
+P6-11,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-17,1,,default,"_,_,_/_,_,_/_,_,_",0,0,0,1,"Whole grid crossed out with a large X; coded all blank per the crossed-out-only rule. Crossed-out content read as 2,4,1/1,2,_/4,_,3 (repeated digits).",auto
+P6-17,2,,default,"_,_,_/_,_,_/_,_,_",0,0,0,1,"Whole grid crossed out with a large X; coded all blank. Crossed-out content read as 1,2,4/2,_,_/4,_,_ (c1 '1' is cut by the X stroke).",auto
+P6-17,3,,default,"_,_,_/_,_,_/_,_,_",0,0,0,1,"Whole grid crossed out with a large X; coded all blank. Crossed-out content read as 9,_,6/2,4,_/1,_,_.",auto
+P6-17,4,,default,"_,_,_/_,_,_/_,_,_",0,0,0,1,"Whole grid crossed out with a large X; coded all blank. Crossed-out content read as 9,_,3/_,6,_/7,_,1. The 3, 6 and 7 are darker/heavier (3 and 7 look written over earlier digits). The 9 and 1 are faint, maybe partly erased. The mid-period photo shows different digits in this grid (e.g. a 5), so it was changed after that photo.",auto
+P6-17,5,1,default,"9,1,5/4,_,_/2,_,_",1,0,0,0,"'15' written to the right of each row and five times under the grid (columns/diagonals), though the grid is only partly filled.",auto
+P6-17,6,2,default,"1,9,5/_,4,_/_,2,_",0,0,0,0,,auto
+P6-17,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,"Whole grid crossed out with a large X; coded all blank. Crossed-out content read as 1,9,5/_,2,_/_,4,_.",auto
+P6-17,8,3,default,"1,9,5/8,4,3/6,2,7",1,0,0,0,"c6 is a 3 written over an earlier digit, with the 3 on top. '15' written beside each row and under each column and one diagonal, plus '12' at the bottom right for the main diagonal (1+4+7). Complete, but not a magic square because of the main diagonal.",auto
+P6-17,9,4,default,"4,3,8/1,5,9/2,7,6",0,0,0,0,"Complete. Rows sum to 15, but columns do not (it looks like a reflected/transposed version of the 2,7,6/9,5,1/4,3,8 square laid out incorrectly). Transcribed as written.",auto
+P6-17,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-17,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-17,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-22,1,1,default,"7,4,5/3,1,3/6,4,8",1,1,0,1,"Line sums written around the grid: 6 above the top-left corner, 16 at the bottom left, 16 right of row 3 and 16 below. Several cells are overwritten. c7 is a 6 written over another digit (possibly 5), ambiguous. c6 is a bold 3 over an earlier digit. c3 is overwritten. 3 appears twice and 4 appears twice.; low confidence: c7=6(0.50)",auto
+P6-22,2,2,default,"4,3,8/9,5,1/2,7,6",0,0,0,1,"Mid-period photo 2 shows an earlier partial version (4,5,8/_,6,_/2,7,_). c2 is a 3 written over a 5 and c5 is a 5 written over a 6. The final grid is a valid magic square.",auto
+P6-22,3,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-22,4,3,default,"3,8,7/8,6,2/5,4,7",0,1,0,1,"c2 and c3 are lighter or partly erased. c7, c8 and c9 are written over faint earlier digits (c9 possibly over an 8). 8 appears twice and 7 appears twice. The nearby 16s belong to box 1 and the 13 belongs to box 7.",auto
+P6-22,5,4,default,"3,6,_/_,8,_/_,2,?",0,0,0,1,c1 is a 3 with a faint vertical stroke or box over it (possibly a 7 over a 3); mid-period photo 1 shows a plain 3. c5 is an 8 possibly over a 6. c9 is a P-shaped mark that is unreadable (maybe a 1 or 7).; low confidence: c1=3(0.50) c9=?(0.40),auto
+P6-22,6,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-22,7,5,default,"1,9,2/6,5,8/4,7,3",1,0,0,1,"Line sums written around the grid: 12 left of row 1, 13 above column 3, 14 right of row 3, and 11 and 11 at the bottom left (diagonal and column 1). c7 looks like a 9 but the 1–9 rule and the student's sums (row 3 = 14, column 1 = 11, diagonal = 11) show it is a 4.",auto
+P6-22,8,6,default,"5,_,_/_,7,_/_,_,4",0,0,0,1,,auto
+P6-22,9,7,default,"_,_,_/_,5,_/_,_,_",0,0,0,0,,auto
+P6-22,10,8,default,"6,_,3/_,1,_/4,_,5",0,0,0,1,"c1 is overwritten. c3 is a 3 written over another digit (possibly an 8). c9 is a 5 written over another digit (possibly a 3). c5 is a faint 1 with a dot. c6 has only a stray dot, so it is treated as blank.",auto
+P6-22,11,9,default,"5,2,8/6,9,1/3,4,7",1,0,0,0,Heavily overwritten: faint earlier digits are visible under most cells. c5 is a 9 possibly over a 4. c6 is a 1 over a faint digit (possibly 5). c9 is a 7 over a 6. The 15 written under the grid is taken as a line sum; it may instead be part of the magic-sum working nearby.; low confidence: c5=9(0.55),auto
+P6-22,12,10,default,"6,7,1/1,5,9/4,3,5",0,1,0,1,"c3 is a 1 with serifs, possibly written over a 2. 1 appears twice and 5 appears twice. The 15 below the grid is the quotient in the 3)45 division, not a line sum.; low confidence: c3=1(0.50)",auto
+P6-20,1,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,"Faint marks are show-through from the reverse side, not student writing.",auto
+P6-20,2,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-20,3,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,"Faint marks are show-through from the reverse side, not student writing.",auto
+P6-20,4,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-20,5,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-20,6,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-20,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-20,8,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-20,9,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-20,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-20,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-20,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-23,1,1,default,"1,3,8/5,9,6/7,2,4",0,0,0,1,"c4 '5' looks traced over or overwritten (bold); c5 written like 'q', read as 9 (all of 1-9 appear once).",auto
+P6-23,2,2,default,"4,1,2/3,5,7/8,9,6",0,0,0,1,c7 '8' looks slightly overwritten. Short dash marks outside the grid to the right of rows 1 and 3; no sums written.,auto
+P6-23,3,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,Grid is in heavy shadow but appears empty.,auto
+P6-23,4,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,"c1 and c2 hold only pencil scribble or cross-out marks; no readable digit, so they are coded blank (crossed-out content only).",auto
+P6-23,5,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-23,6,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,"Small faint mark like ""'5"" or ""15"" with a squiggle at the bottom-right corner of c9, partly outside the grid. It could be a stray sum or show-through from the back; not counted as a digit or a sum. Also a tiny dot in c8.",auto
+P6-23,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-23,8,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-23,9,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-23,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-23,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-23,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-21,1,1,default,"1,2,3/4,5,6/7,8,9",0,0,0,1,,auto
+P6-21,2,2,default,"8,4,2/_,_,_/1,_,3",0,0,0,1,"c2 is overwritten. It looks like a 4 written over another digit. c3 is overwritten or scribbled, with a bold 2-like shape on top. Both readings are uncertain.; low confidence: c2=4(0.45) c3=2(0.45)",auto
+P6-21,3,3,default,"1,_,3/_,8,4/_,_,2",0,0,0,1,,auto
+P6-21,4,4,default,"?,_,8/6,1,_/_,_,_",0,0,0,1,"c1 has a small scribbled or crossed mark, possibly a small 1 that was overwritten or crossed out. It is illegible.; low confidence: c1=?(0.40)",auto
+P6-21,5,5,default,"2,9,1/3,5,4/7,6,8",0,0,0,1,"c1 is overwritten: a bold 2 over what may be a 3. c7 has a Z-like shape, read as 7 with a crossbar or a 7 overwritten. I settled c1 and c7 using the rule that 1–9 each appear once, since 2 and 7 were the missing digits.",auto
+P6-21,6,6,default,"3,8,2/4,5,_/6,_,?",0,0,0,1,"c1 is a bold 3 that may be written over a 2. c9 is a heavy scribble, either a crossed-out digit or an illegible overwrite.; low confidence: c9=?(0.35)",auto
+P6-21,7,7,default,"_,_,8/3,1,6/5,9,2",0,0,0,1,c4 is overwritten. It looks like a 3 over a 2 and is uncertain.; low confidence: c4=3(0.55),auto
+P6-21,8,8,default,"_,5,_/2,3,4/_,1,_",0,0,0,1,,auto
+P6-21,9,9,default,"_,3,_/_,5,_/_,1,_",0,0,0,1,,auto
+P6-21,10,10,default,"5,9,1/3,4,8/7,2,6",0,0,0,0,"Several cells are overwritten. c3 is a 1 or 7 with a slash, read as 1. c5 is a bold 4 over another digit. c7 is a bold 7 over another digit, possibly 4. c8 is a bold 2 over another digit. The bold, darker overwrites look like a later revision.; low confidence: c3=1(0.45) c7=7(0.55)",auto
+P6-21,11,11,default,"6,8,1/2,4,2/7,5,3",0,1,0,0,c9 is a bold 3 over an earlier 4. The digit 2 appears twice (c4 and c6); transcribed as written.,auto
+P6-21,12,12,default,"2,3,8/4,5,6/9,7,8",0,1,0,0,c3 is an 8 that may be written over another digit. The digit 8 appears twice (c3 and c9); transcribed as written.,auto
+P6-21,13,13,default,"4,3,8/9,5,1/2,7,6",0,0,0,0,"student-drawn grid, Bottom right of the front page, below printed box 12, circled; A small hand-drawn grid with a circle around it. Its contents form a valid magic square.",auto
+P6-02,1,1,default,"5,4,7/_,3,8/6,9,1",0,0,0,1,"c4 has only a small faint mark (possible erasure, maybe of a 2), coded blank. c2 is a 4 with an extra stroke, possibly overwritten. c9 is a 1 written with a foot, so it looks like an L. 2 is missing and the square is not magic.",auto
+P6-02,2,2,default,"9,2,4/5,_,8/1,_,3",0,0,0,1,"Box was erased and rewritten. Mid photo showed 7,7,_/8,3,4/1,9,6. c5 and c8 hold only faint ghost marks (Z/7-like in c5, 7/F-like in c8), likely erasure residue, coded blank. c6: dark 8 written over a lighter 4 or 5.; low confidence: c5=_(0.40) c8=_(0.40)",auto
+P6-02,3,3,default,"4,3,8/9,5,1/2,7,6",0,0,0,0,Valid magic square. To its right the student wrote pairs that sum to 10 (1 9? / 2 8 / 3 7 / 4 6). These are not line sums.,auto
+P6-02,4,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-02,5,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-02,6,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-02,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-02,8,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-02,9,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-02,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-02,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-02,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-19,1,1,default,"9,6,3/8,5,2/7,4,1",0,0,0,1,c7 written like '>' and read as 7 because each digit appears once. An unclear mark ('1<' or '1.') beside the top row may be a partial sum; not counted as a sum.,auto
+P6-19,2,2,default,"7,4,3/1,9,5/6,2,8",1,0,0,1,"'14' written to the right of the top row (7+4+3=14). A loop is drawn around the centre 9, reaching into the c8 area.",auto
+P6-19,3,3,default,"_,_,5/_,_,4/2,7,9",1,0,0,1,"'18' written to the right (column 3: 5+4+9=18). In mid-period photos 2 and 3, c2=8 and c5=1; these were erased by the end of the period, and faint traces remain. c6 is a 4 written in a crossed style.",auto
+P6-19,4,4,default,"9,1,4/8,5,2/6,7,3",0,0,0,1,c9 is a 3 with scribbles or an overwrite on its upper left. c8 7 is written small.,auto
+P6-19,5,5,default,"_,5,8/9,3,6/7,?,1",0,0,0,1,"Lighter pencil than boxes 1-4. c1 has a faint erased mark (possibly 2), recorded as blank. c8 has 7 and 2 overwritten and it is unclear which is on top. c9 '1' is faint and may be partly erased. c7 is a 7 with a hooked top.; low confidence: c1=_(0.50) c8=?(0.40) c9=1(0.55)",auto
+P6-19,6,6,default,"9,7,8/5,1,3/2,6,4",1,0,0,0,"Vertical lines are drawn through columns 2 and 3, with '15' written at the top of each (column sums). c9 is a 4 written in a crossed style resembling 7, read by the once-each rule. c5 '1' is faint. c4 has a dot. c7 is a 2 written like 'z'.",auto
+P6-19,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-19,8,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-19,9,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-19,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-19,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-19,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-06,1,1,default,"1,3,8/4,6,5/2,9,7",0,0,0,1,,auto
+P6-06,2,2,default,"6,_,_/3,1,7/2,5,4",0,0,0,1,,auto
+P6-06,3,3,default,"1,3,9/5,2,6/4,7,8",0,0,0,1,"Small '>' mark to the left of the bottom row, outside the grid.",auto
+P6-06,4,4,default,"1,2,3/4,5,6/7,8,9",0,0,0,1,,auto
+P6-06,5,5,default,"1,3,5/2,4,6/7,8,_",0,0,0,1,c7 '7' is lighter than the rest. c8 '8' is very faint and may have been erased; I transcribed it as visible. A curved stroke runs from c1 into c2.; low confidence: c8=8(0.50),auto
+P6-06,6,6,default,"1,4,5/9,2,6/3,8,7",0,0,0,1,"Written as Spanish number words, converted to digits: uno cuatro cinco / nueve dos seis / tres ocho siete.",auto
+P6-06,7,7,default,"1,9,2/6,5,8/4,7,3",0,0,0,1,,auto
+P6-06,8,8,default,"1,2,3/4,5,6/8,9,10",0,1,0,1,"Top two rows are phonetic French number words, converted to digits: un duh twah / cat sanq ses (1 2 3 / 4 5 6). Bottom row is written in digits 8 9 10. 7 is missing and the box contains 10.",auto
+P6-06,9,9,default,"1,2,3/4,5,6/7,8,9",0,0,1,1,"Written as Chinese numerals, converted to digits: 一二三 / 四五六 / 七八九. In c1 and c2 the numeral is written over scribbled or overwritten marks.",auto
+P6-06,10,10,default,"1,2,3/4,5,6/7,8,10",0,1,0,1,"Written as Roman numerals, converted to digits: I II III / IV V VI / VII VIII X. c9 is X (10), so IX is skipped. The circle drawn around box 11 passes through c9.",auto
+P6-06,11,11,default,"2,7,6/9,5,1/4,3,8",0,0,0,1,"Faint traces of erased earlier digits under several cells; the mid-period photo shows an earlier attempt (1,4?,5 top row; 4?,6 right column). The box is circled with a large hand-drawn circle, which may mark it as the final answer.",auto
+P6-06,12,12,default,"_,5,8/8,1,6/_,9,_",0,1,0,1,"c3 '8' is very faint and possibly erased. c4 '8' and c6 '6' show traces of overwriting. 8 appears twice, transcribed as written.; low confidence: c3=8(0.50)",auto
+P6-13,1,1,default,"1,3,9/5,2,6/4,7,8",0,0,0,1,,auto
+P6-13,2,2,default,"1,3,5/2,4,6/7,8,9",1,0,0,1,Row sums written to the right: '= 9' beside top row and '12' beside middle row.,auto
+P6-13,3,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,"Empty. '45÷3=15' is written below the grid (magic-sum calculation, not a line sum).",auto
+P6-13,4,3,default,"1,_,_/6,_,_/4,_,_",0,0,0,1,Brown stain/debris on the line between c6 and c9; not a digit.,auto
+P6-13,5,4,default,"1,9,2/8,3,4/5,6,7",0,0,0,1,,auto
+P6-13,6,5,default,"1,9,5/_,_,_/_,_,4",0,0,0,1,"c6 has a small comma-like mark, possibly an erased digit; coded blank. c9 '4' is faint, possibly partly erased, but still visible.",auto
+P6-13,7,6,default,"2,6,7/9,1,5/_,8,7",0,1,0,1,"c3 7 and c6 5 appear overwritten (darker strokes over an earlier digit); top digit coded. c9 is a faint, probably partly erased 7, coded as visible. The repeated 7 is transcribed as written.",auto
+P6-13,8,7,default,"4,_,?/9,1,5/2,_,3",0,0,0,1,"c3 has a faint single slanted stroke, possibly an erased digit or a 1; coded ?. c1 4, c7 2 and c9 3 are lighter than 9, 1, 5 and were absent in mid-period photo 2 (only 9,1,5 present then), so they were added later.; low confidence: c3=?(0.40)",auto
+P6-13,9,8,default,"5,6,6/1,2,9/7,_,_",0,1,0,0,"Mixed darkness: 5, 2 and 9 are dark; 6 (c2), 6 (c3), 1 (c4) and 7 (c7) are faint, possibly partly erased, but still visible. c9 may have a very faint mark; coded blank. Duplicate 6 transcribed as written.; low confidence: c7=7(0.55)",auto
+P6-13,10,9,default,"2,7,6/9,5,4/4,3,8",0,1,0,0,c6 4 has an unusual shape (possibly overwritten). Duplicate 4 transcribed as written. '45÷9=5' is written below the grid (not a line sum).,auto
+P6-13,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,Empty; small dot on the c5/c8 line is not a digit.,auto
+P6-13,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-09,1,1,default,"1,2,3/4,5,6/7,8,9",1,0,0,1,"Row sums '=15' written to the right of each row; column sums '15 15 15' written below. Extra marks outside the grid: '3' and '5' in the left margin, a downward arrow along the left edge, and '3' above the top-right. A light loop is drawn over c2/c5. c8 looks a little like a 3 but reads as 8 under the one-each rule. In mid-photo the top row read 1,4,3 '=', so c2 was probably changed from 4 to 2 after the mid-period photo. Text 'because there is' is written above the grid.",auto
+P6-09,2,2,default,"1,4,3/2,5,6/7,8,9",0,0,0,0,,auto
+P6-09,3,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,"Faint marks are bleed-through from the back of the page, not student entries.",auto
+P6-09,4,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-09,5,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-09,6,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,"Faint marks are bleed-through from the back of the page, not student entries.",auto
+P6-09,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-09,8,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-09,9,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-09,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-09,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-09,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-03,1,1,default,"4,3,8/9,5,1/2,7,6",1,0,0,1,"c1 is a 4 with a small comma-like mark beside it; read as 4 (fits the 1-9 once rule). The sum 15 is written beside every row, above and below every column, and at the diagonal corner. In the mid-period photo the left column read 9/8/7, so the box was changed after that photo; no traces of the old digits are visible on the final page.",auto
+P6-03,2,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-03,3,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-03,4,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-03,5,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-03,6,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-03,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-03,8,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-03,9,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-03,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-03,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-03,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-10,1,1,default,"7,_,_/_,5,_/_,_,3",1,0,0,1,"'15' written beside every row, under/over every column and at diagonal corners. Faint erased pencil marks in c2 (looks like an erased 6), c4, c7, c8; coded blank as erased. Mid-period photo 1 showed different content (approx. 9,5 top row, 6 centre, 4 bottom row), later erased.",auto
+P6-10,2,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-10,3,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-10,4,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-10,5,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-10,6,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-10,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-10,8,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-10,9,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-10,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-10,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-10,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-12,1,1,default,"5,9,6/2,1,3/8,4,7",1,0,0,1,"""=16 =16 =16"" written to the right of the grid. A loop is drawn around the right column (6,3,7), and there are faint diagonal pencil lines across the grid. c2 is read as 9 because it is the only digit missing from the box (shape looks like 7 or 9).",auto
+P6-12,2,2,default,"_,_,4/_,2,7/8,_,1",0,0,0,1,,auto
+P6-12,3,3,default,"_,_,5/6,1,8/9,_,2",0,0,0,1,,auto
+P6-12,4,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-12,5,4,default,"5,8,_/7,1,_/6,_,9",0,0,0,0,,auto
+P6-12,6,5,default,"4,5,6/_,2,_/7,_,9",1,0,0,1,"""=15"" beside the top row and ""15"" above the right column. c3 is a 6 with an extra vertical stroke after it (""6|""). c7 is a 7 with an extra slash. c9 has a stroke through it and could be 8 or 9; read as 9. A faint diagonal line runs across the grid.",auto
+P6-12,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-12,8,6,default,"3,9,6/8,5,2/4,1,7",1,0,0,0,"c1 is overwritten (3 and 8 superimposed); read as 3 by the once-each rule because 8 is in c4. c8 is overwritten (1 over 3); read as 1 by the once-each rule. A diagonal line runs from the bottom-left corner up the anti-diagonal, with a small ""15"" at the top-right corner, and a bracket is drawn around the box. Digits look darker than on earlier boxes.",auto
+P6-12,9,7,default,"3,6,_/5,1,9/7,8,_",1,0,0,1,"""15"" beside the middle row and ""15"" below the middle column. Loops are drawn around the middle column and the middle row. c3 has a faint mark that is treated as blank.",auto
+P6-12,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-12,11,8,default,"4,3,8/9,5,1/2,7,6",0,0,0,0,"c2 has a small extra tick (""3'""). Darker writing, possibly a different pencil.",auto
+P6-12,12,9,default,"8,_,_/_,_,_/_,_,9",0,0,0,0,,auto
+P6-08,1,1,default,"1,3,2/3,2,1/2,1,3",1,1,0,1,Repeated digits (only 1-3 used). Sum 6 written beside each row and under each column.,auto
+P6-08,2,2,default,"4,6,8/3,7,9/_,_,?",1,0,0,1,"c9 is shaped like a 'd' and cannot be read; under the 1-9 rule it should be 1, 2 or 5, and the column sum of 18 suggests 1. Sum 18 beside row 1 and 18 under column 3.; low confidence: c9=?(0.35)",auto
+P6-08,3,3,default,"_,_,6/_,_,4/3,7,1",1,0,0,1,"c1 shows a very faint erased mark (looks like 5), and c2 shows a faint erased smudge; both coded blank. c7 '3' is lighter than the other digits. '11' written under column 3.",auto
+P6-08,4,4,default,"9,2,4/_,_,_/_,_,7",1,0,0,1,"Faint erased marks in c4 (looks like 4), c5 and c8 (looks like 0 or 9); coded blank. c9 is lighter and could be 7 or 1 (it has a long top stroke). '15' beside row 1 and '15' under column 3.; low confidence: c4=_(0.50) c9=7(0.55)",auto
+P6-08,5,5,default,"8,3,4/5,1,9/7,6,2",1,0,0,1,'15' beside each row and under each column. Rows and columns sum to 15 but the diagonals do not; transcribed as written.,auto
+P6-08,6,6,default,"8,3,4/1,5,9/7,2,6",1,0,0,1,"Changed after the mid-period photo, which showed _,_,4/5,5,9/7,2,6. In the final page c4 '1' is written over an erased digit (probably 5), and c5 '5' is written over an erased digit (probably 3). Faint '15' beside rows 2 and 3 and above the top right corner; a '5' and arrow scribbles to the right.",auto
+P6-08,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-08,8,7,default,"8,_,7/_,6,_/_,9,?",0,0,0,0,"c1 '8' is in darker pencil. c3 '7' and c5 '6' are very faint (possibly erased) and are coded as visible. c9 is overwritten (looks like 9 over 8, or the reverse) and cannot be read.; low confidence: c3=7(0.50) c5=6(0.50) c9=?(0.30)",auto
+P6-08,9,8,default,"_,3,4/5,1,9/_,6,_",0,0,0,0,c3 '4' sits high in the cell.,auto
+P6-08,10,9,default,"4,3,8/9,5,1/2,7,6",0,0,0,0,The grid is circled. c9 '6' is written like a 'b'. This is a valid magic square.,auto
+P6-08,11,10,default,"8,2,5/4,7,1/3,_,9",1,0,0,0,"c1 '8', c2 '2' and c4 '4' are faint and lighter (possibly partly erased); c5 '7' is lighter too. '15' beside row 1.; low confidence: c1=8(0.55)",auto
+P6-08,12,11,default,"8,3,4/_,5,2/_,7,9",0,0,0,?,,auto
+P6-04,1,1,default,"7,_,6/_,9,_/2,_,8",1,0,0,,"c1 7 appears written over another digit; c2 has a very faint (erased) 2, coded blank; c3 has a faint erased mark to the left of the 6; c9 8 is overwritten (8 over another digit, possibly 6). '18' written to the right of row 1; faint '15'/'14' near the bottom-right corner.; low confidence: c2=_(0.55)",auto
+P6-04,2,2,default,"1,9,3/_,_,8/7,_,2",1,0,0,,"c4 (faint 4) and c5 (faint 1) look erased, so they are coded blank. c7 7 is lighter pencil but still visible, so it is kept. '13' written above the grid and to the right of row 1.; low confidence: c4=_(0.50) c5=_(0.50) c7=7(0.55)",auto
+P6-04,3,3,default,"4,9,5/_,_,7/_,_,3",0,0,0,,"c3 5 may have a faint overwrite. '45' and a circled '15' are written to the right (magic sum work). The triple lists (5,7,3 / 5,6,4 / 5,9,1 / 5,8,2) next to it are not counted as line sums for this grid.",auto
+P6-04,4,4,default,"1,8,6/9,_,_/5,_,_",0,0,0,,Written in lighter pencil than boxes 1–3.,auto
+P6-04,5,,default,"_,_,_/_,_,_/_,_,_",0,0,0,,,auto
+P6-04,6,,default,"_,_,_/_,_,_/_,_,_",0,0,0,,,auto
+P6-04,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,,,auto
+P6-04,8,,default,"_,_,_/_,_,_/_,_,_",0,0,0,,,auto
+P6-04,9,,default,"_,_,_/_,_,_/_,_,_",0,0,0,,,auto
+P6-04,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,,,auto
+P6-04,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,,,auto
+P6-04,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,,,auto
+P6-07,1,1,default,"1,9,3/6,2,5/7,_,5",0,1,0,1,"c6 looks like a 5 written over another digit (possibly 3), with a stroke on top. c8 has a faint erased digit (possibly 6), coded as blank. The digit 5 appears twice (c6 and c9) and 4 and 8 are missing; transcribed as written.",auto
+P6-07,2,2,default,"2,4,7/5,6,1/_,8,9",0,0,0,1,"c7 has a faint erased digit (looks like 2), coded as blank. c3 is a 7 with a crossbar or extra stroke, possibly an overwrite. c6 is a 1 with a small tick at the top, possibly written over another digit.",auto
+P6-07,3,3,default,"8,3,4/1,5,9/6,7,2",1,0,0,1,"Line sums of 15 are written beside each row, under each column, and at both diagonal corners (top-right and bottom-right). c4 is a 1 written over another digit. c6 is a 9 that may be written over a 4. The finished square is a valid magic square.",auto
+P6-07,4,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-07,5,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-07,6,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-07,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-07,8,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-07,9,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-07,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-07,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-07,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-14,1,1,default,"9,3,1/7,2,8/4,6,5",1,0,0,1,"Line sums written around the grid: 9+7+4=20, 3+2+6=11, 1+8+5=14 above; 9+2+5=16 and 1+2+4=7 at left; 7+2+8=17 and 4+6+5=10 at right. The 3+2+6 sum confirms that c2 is 3. Two diagonal lines run corner to corner through the grid, and loops circle the rows and columns. These look like marks for the lines being checked, not a cross-out, so the digits are transcribed. The ink is the same as in box 2.",auto
+P6-14,2,2,default,"4,1,6/9,2,8/3,7,5",0,0,0,1,"The sums to the left of this grid (7+2+8=17, 4+6+5=10) are for box 1's rows, not this grid.",auto
+P6-14,3,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-14,4,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-14,5,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-14,6,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-14,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-14,8,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-14,9,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-14,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-14,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-14,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-16,1,1,default,"1,4,3/?,5,6/7,8,9",0,0,0,1,"Loop drawn around the main diagonal c1-c5-c9 (highlighting, not sums). c1 overwritten (looks like 1 with extra stroke, 'h'-like). c4 overwritten: 4-like digit over a round shape, top digit unclear (could be 4 or 2). c3 written like ')' and read as 3.; low confidence: c1=1(0.55) c4=?(0.35)",auto
+P6-16,2,2,default,"7,2,1/5,6,3/4,8,_",0,0,0,1,c6 written like ')' and read as 3. Small stray mark to right of 8 in c8. c9 blank.,auto
+P6-16,3,3,default,"4,3,2/9,5,?/2,7,8",0,1,0,0,"c3 small 2 with a tick mark. c4 9 with small superscript mark (2/x) beside it. c5 has a mark before the 5 (could read '+5' or '15'). c6 unclear, 5 or 8. Repeated 2 (c3, c7) transcribed as written.; low confidence: c5=5(0.40) c6=?(0.30)",auto
+P6-16,4,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-16,5,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-16,6,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-16,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,Faint show-through from back of page; no writing in grid.,auto
+P6-16,8,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,Faint show-through from back of page; no writing in grid.,auto
+P6-16,9,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-16,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-16,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-16,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-05,1,1,default,"3,4,2/1,5,_/_,_,_",0,0,0,1,"Partially filled (5 of 9 cells). c5 '5' written in an S-like form. Small faint stray mark in the lower-left area of c7; not a digit, so c7 is blank.",auto
+P6-05,2,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-05,3,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-05,4,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-05,5,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-05,6,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,Faint writing showing through from the back side; not on the front.,auto
+P6-05,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-05,8,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,Faint writing showing through from the back side; not on the front.,auto
+P6-05,9,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,Faint writing showing through from the back side; not on the front.,auto
+P6-05,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-05,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-05,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-15,1,,default,"_,_,_/_,_,_/_,_,_",1,0,0,1,"All nine cells are scribbled or crossed out in pencil, so coded as blank (only crossed-out content). The digits underneath are not readable. c7 may contain a '1' that is not crossed out. Sums are written beside the grid (13 and 6 to the right of rows 1–2) and under the columns (13, 16, 15).",auto
+P6-15,2,1,default,"7,1,6/5,?,_/3,9,2",1,0,0,1,"c4 is overwritten: a 5 written over another digit, possibly a 1 or 3 ('15'). c5 has a small dark mark over a faint erased digit (5 or 2), so coded '?'. c6 has a very faint erased '2', coded blank. c9 is a 2, possibly written over a 4. Row 3 is circled with '14' beside it. Column 1 and a diagonal are circled with '13' below. A long pencil curve runs from this grid across the page.; low confidence: c5=?(0.30) c6=_(0.50)",auto
+P6-15,3,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,Empty. A stray pencil curve passes through it.,auto
+P6-15,4,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-15,5,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-15,6,2,default,"9,4,5/8,6,2/6,5,_",1,1,0,0,"Many cells are overwritten. c2 could be a 4 or a 9. c3 is a 5, possibly written over a 6. c4 is an 8 over another digit. c5 is a 6 over another digit, possibly 0 or 5. c7 is a faint, overwritten 6. c8 is a 5 over another digit, possibly 4. '15' is written left of each row and 15, 13, 13 under the columns. These totals don't match the digits.; low confidence: c2=4(0.55) c5=6(0.50) c7=6(0.45) c8=5(0.40)",auto
+P6-15,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,Empty. A stray pencil curve passes through it.,auto
+P6-15,8,3,default,"4,3,8/9,5,1/2,7,6",1,0,0,0,"c2 is overwritten (3 and 9 strokes overlap) and was read as 3 using the each-digit-once rule. c4 is a faint figure like a 1 with a top serif (could be read as 7), read as 1 using the same rule. c6 is a 9, possibly over a 4. c8 is a 7 with a faint stroke. '13' is written left of row 1.; low confidence: c2=3(0.55) c6=1(0.55)",auto
+P6-15,9,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-15,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-15,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-15,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,Empty. A stray pencil curve passes through it.,auto
+P6-18,1,,default,"_,_,_/_,_,_/_,_,_",0,0,0,1,"Whole grid crossed out by a large X (two diagonal lines running past the grid edges), so coded as blank (only crossed-out content). Digits under the X: 1,4,2/3,5,7/8,6,9. c1 '1' is faint (possibly erased) and c3 '2' has an extra mark. The X might instead be diagonal lines drawn for checking; if so, the cells read 1,4,2/3,5,7/8,6,9.",auto
+P6-18,2,1,default,"4,3,8/9,5,1/2,7,6",0,0,0,0,c2 '3' written open (like a backward c). c4 '9' written like 'a'.,auto
+P6-18,3,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,"Small grey smudge in c5, not a digit.",auto
+P6-18,4,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-18,5,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-18,6,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-18,7,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-18,8,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-18,9,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-18,10,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-18,11,,default,"_,_,_/_,_,_/_,_,_",0,0,0,0,,auto
+P6-18,12,,default,"_,_,_/_,_,_/_,_,_",0,0,0,?,,auto

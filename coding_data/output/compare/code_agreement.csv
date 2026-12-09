@@ -1,0 +1,11 @@
+code,pass,n,agreement,kappa,kind_agreement
+seed_15,worksheet,22,0.864,0.824,0.955
+seed_center5,worksheet,22,0.773,0.719,0.955
+seed_pairs,worksheet,22,0.773,0.710,1.000
+seed_rule,worksheet,22,0.818,0.000,0.818
+wu_present,warmup,22,1.000,1.000,
+wu_q1,warmup,22,0.864,0.815,
+wu_correct_q1,warmup,22,1.000,1.000,
+wu_q2,warmup,22,0.909,0.878,
+wu_correct_q2,warmup,22,0.909,0.779,
+pair_evidence,warmup,22,1.000,1.000,

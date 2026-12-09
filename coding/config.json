@@ -1,0 +1,8 @@
+{
+  "periods": {
+    "5": {"raw_dir": "../period_5_raw", "students_csv": "period5_students.csv",
+          "data_dir": "../coding_data"},
+    "6": {"raw_dir": "../period_6_raw", "pages_csv": "../sorter/period6_pages.csv",
+          "data_dir": "../coding_data_p6"}
+  }
+}

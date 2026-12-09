@@ -1,0 +1,73 @@
+{
+  "backend": "claude_code",
+  "boxes": "human",
+  "claude_code_path": null,
+  "cli_timeout": 1500,
+  "model": "claude-opus-5-5",
+  "effort": {
+    "transcribe": "high",
+    "worksheet": "high",
+    "warmup": "high",
+    "hint": "high"
+  },
+  "max_tokens": 32000,
+  "fallbacks": "default",
+  "page_long_side": 1568,
+  "crop_source_side": 3000,
+  "crop_margin": 0.3,
+  "header_fallback": {
+    "front": 0.19,
+    "back": 0.17
+  },
+  "low_confidence": 0.6,
+  "workers": 3,
+  "pilot": [
+    "8",
+    "14",
+    "24"
+  ],
+  "prompts": {
+    "transcribe": [
+      "task_transcribe.md",
+      "codebook_3_1_general.md",
+      "codebook_3_2_boxes.md"
+    ],
+    "worksheet": [
+      "task_worksheet.md",
+      "codebook_3_1_general.md",
+      "codebook_3_3_measures.md",
+      "codebook_3_6_seeds.md"
+    ],
+    "warmup": [
+      "task_warmup.md",
+      "codebook_3_1_general.md",
+      "codebook_3_4_warmup.md"
+    ]
+  },
+  "period6": {
+    "boxes": "model",
+    "pilot": [
+      "16",
+      "9",
+      "3"
+    ],
+    "prompts": {
+      "transcribe": [
+        "task_transcribe_p6.md",
+        "codebook_3_1_general.md",
+        "codebook_3_2_boxes.md"
+      ],
+      "worksheet": [
+        "task_worksheet_p6.md",
+        "codebook_3_1_general.md",
+        "codebook_3_3_measures.md",
+        "codebook_3_6_seeds.md"
+      ],
+      "hint": [
+        "task_hint_p6.md",
+        "codebook_3_1_general.md",
+        "codebook_p6_hint.md"
+      ]
+    }
+  }
+}

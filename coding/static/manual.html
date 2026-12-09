@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Magic squares coding</title>
+<link rel="stylesheet" href="/static/manual.css">
+</head>
+<body>
+<header id="top">
+  <div class="brand">Magic squares coding <span id="cbver"></span></div>
+  <div id="passes" role="tablist"></div>
+  <div class="nav">
+    <button id="prev" title="Previous student (Alt+←)">‹</button>
+    <div id="who"></div>
+    <button id="next" title="Next student (Alt+→)">›</button>
+  </div>
+  <button id="done"></button>
+  <span id="saved"></span>
+  <button id="export">Export CSVs</button>
+</header>
+
+<aside id="queue">
+  <div class="qhead"><span>Student</span><span>Grp</span><span id="qpasses"></span></div>
+  <div id="qlist"></div>
+  <div class="legend">○ not started · ◐ in progress · ● done<br><span class="chk">?</span> ID still to check in the mapping</div>
+</aside>
+
+<section id="viewer">
+  <div id="pagetabs"></div>
+  <div id="stage"><img id="pg" alt="" draggable="false"></div>
+  <div class="zoomctl">
+    <button id="zout" title="Zoom out">−</button>
+    <button id="zfit" title="Fit page (F)">Fit</button>
+    <button id="zin" title="Zoom in">+</button>
+    <button id="turn" title="Turn this photo a quarter turn clockwise, for good (also for the automatic coder)">⟳ Turn page</button>
+    <span class="hint">scroll to zoom · drag to pan</span>
+  </div>
+</section>
+
+<section id="panel">
+  <div id="problems"></div>
+
+  <div id="ws-only">
+    <h2>Boxes <span class="sub">type a digit and it moves on · <kbd>_</kbd>/<kbd>space</kbd> blank · <kbd>?</kbd> illegible · arrows move · double-click a cell to type 10+</span></h2>
+    <div id="boxes"></div>
+    <button id="addbox">+ Add box (student-drawn grid)</button>
+
+    <h2>Computed measures <span class="sub">live, from measures.py</span></h2>
+    <div id="measures"></div>
+  </div>
+
+  <h2 id="codes-title"></h2>
+  <div id="codes"></div>
+</section>
+
+<div id="toast"></div>
+<script src="/static/manual.js"></script>
+</body>
+</html>
